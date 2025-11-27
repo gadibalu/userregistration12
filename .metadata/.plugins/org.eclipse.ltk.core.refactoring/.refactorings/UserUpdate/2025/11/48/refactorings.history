@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;UserNotExist.java&apos; to &apos;Userget/src/main/java/org.in.get.exception&apos;&#x0D;&#x0A;- Original project: &apos;UserUpdate&apos;&#x0D;&#x0A;- Destination element: &apos;Userget/src/main/java/org.in.get.exception&apos;&#x0D;&#x0A;- Original element: &apos;org.in.update.exeception.UserNotExist.java&apos;" description="Copy compilation unit" destination="=Userget/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;org.in.get.exception" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;org.in.update.exeception{UserNotExist.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1764152769044" units="1" version="1.0"/>
+</session>

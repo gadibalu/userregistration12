@@ -1,0 +1,5 @@
+package org.in.user.dto;
+
+public class UserDto {
+
+}

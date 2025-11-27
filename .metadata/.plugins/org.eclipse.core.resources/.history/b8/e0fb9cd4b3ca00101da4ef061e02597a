@@ -1,0 +1,9 @@
+package org.in.get.service;
+
+import org.in.get.dto.UserDto;
+
+public interface UserService {
+	
+	public UserDto get(UserDto dto);
+
+}

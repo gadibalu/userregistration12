@@ -1,0 +1,24 @@
+package org.in.get.service;
+
+import org.in.get.dto.UserDto;
+import org.in.get.exception.UserNotExist;
+import org.in.get.mapper.UserMapper;
+import org.in.get.repository.UserRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+
+public class UserServiceimpl implements UserService{
+	@Autowired
+	public UserRepository repo;
+
+	@Override
+	public UserDto get(UserDto dto) throws UserNotExist {
+		if(repo.findById(dto.getUid()).isPresent()) {
+			throw new UserNotExist("data not found:");
+		}
+		
+		
+		// TODO Auto-generated method stub
+		return UserMapper.converttoDto(repo.);
+	}
+
+}

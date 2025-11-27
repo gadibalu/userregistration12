@@ -1,0 +1,9 @@
+package org.in.update.service;
+
+import org.in.update.dto.UserDto;
+
+public interface UserService {
+	
+	public UserDto update(int uid,UserDto dto);
+
+}

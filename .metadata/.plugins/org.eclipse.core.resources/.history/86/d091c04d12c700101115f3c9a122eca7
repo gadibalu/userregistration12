@@ -1,0 +1,11 @@
+package org.in.user.dto;
+
+import org.in.user.entity.UserEntity;
+
+public class UserDto {
+	
+	public static UserDto converttoEntity(UserDto dto) {
+		return new UserDto(dto.)
+		
+}
+}

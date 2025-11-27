@@ -1,0 +1,12 @@
+package org.in.api;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class SecurityConfig {
+	@bean
+	public RouteLocator customrouteLocator(RouteLocatorBuilder builder) {
+		
+	}
+
+}
